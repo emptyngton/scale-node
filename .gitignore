@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+
+# Environments
+.env
+.venv/
+venv/
+
+# Editors/OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build/Dist
+build/
+dist/
+
+# ComfyUI cache/artifacts (optional; ignore if you keep them elsewhere)
+outputs/
+input/
